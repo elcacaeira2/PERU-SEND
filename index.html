@@ -874,6 +874,12 @@
       margin-right: 7px;
     }
 
+    .machine-card.is-sold img,
+    .machine-card.is-sold h4,
+    .machine-card.is-sold .machine-specs {
+      filter: grayscale(100%);
+    }
+
     .parts-card img {
       height: 180px;
     }
@@ -1394,10 +1400,10 @@
           <h3>Maquinaria de segunda mano para venta local</h3>
           <div class="machine-grid">
             <article class="machine-card">
-              <img src="imagenes/maquinaria-local-cat-329d2l.jpg" alt="Excavadora Caterpillar 329D2L en venta local">
+              <img src="imagenes/maquinaria-local-cat-329d2l.jpg" alt="Excavadora Caterpillar 329D en venta local">
               <div class="machine-body">
-                <h4>Excavadora sobre orugas 2018 CATERPILLAR 329D2L</h4>
-                <div class="machine-price">$ 95,000 + IGV</div>
+                <h4>Excavadora sobre orugas 2018 CATERPILLAR 329D</h4>
+                <div class="machine-price">$ 92,150 + IGV</div>
                 <ul class="machine-specs">
                   <li>Potencia: 209 HP</li>
                   <li>Horas: 460</li>
@@ -1406,15 +1412,15 @@
                   <li>Inspeccionada, verificada y con entrega segura</li>
                   <li>Operativa, overhauleada y lista para trabajar</li>
                 </ul>
-                <button class="btn btn-blue" onclick="quoteMachine('Excavadora sobre orugas CATERPILLAR 329D2L (2018) - venta local')">Cotizar</button>
+                <button class="btn btn-blue" onclick="quoteMachine('Excavadora sobre orugas 2018 CATERPILLAR 329D - venta local')">Cotizar</button>
               </div>
             </article>
 
-            <article class="machine-card">
-              <img src="imagenes/maquinaria-local-bobcat-s570.jpg" alt="Minicargador Bobcat S570 en venta local">
+            <article class="machine-card is-sold">
+              <img src="imagenes/maquinaria-local-bobcat-s570.jpg" alt="Minicargador Bobcat S570">
               <div class="machine-body">
                 <h4>Minicargador 2013 BOBCAT S570</h4>
-                <div class="machine-price">$ 25,000 + IGV</div>
+                <strong class="machine-price">VENDIDO</strong>
                 <ul class="machine-specs">
                   <li>Potencia: 61 HP</li>
                   <li>Horas: 3,800</li>
@@ -1423,15 +1429,14 @@
                   <li>Inspeccionada, verificada y con entrega segura</li>
                   <li>Operativa y lista para trabajar</li>
                 </ul>
-                <button class="btn btn-blue" onclick="quoteMachine('Minicargador 2013 BOBCAT S570 - venta local')">Cotizar</button>
               </div>
             </article>
 
-            <article class="machine-card">
-              <img src="imagenes/maquinaria-local-volvo-l90g.jpg" alt="Cargador frontal Volvo L90G en venta local">
+            <article class="machine-card is-sold">
+              <img src="imagenes/maquinaria-local-volvo-l90g.jpg" alt="Cargador frontal Volvo L90G">
               <div class="machine-body">
                 <h4>Cargador frontal 2012 VOLVO L90G</h4>
-                <div class="machine-price">$ 74,000 + IGV</div>
+                <strong class="machine-price">VENDIDO</strong>
                 <ul class="machine-specs">
                   <li>Potencia: 173 HP</li>
                   <li>Horas: 9,968</li>
@@ -1440,7 +1445,6 @@
                   <li>Inspeccionada, verificada y con entrega segura</li>
                   <li>Operativa y lista para trabajar</li>
                 </ul>
-                <button class="btn btn-blue" onclick="quoteMachine('Cargador frontal 2012 VOLVO L90G - venta local')">Cotizar</button>
               </div>
             </article>
 
@@ -2226,4 +2230,3 @@
   </script>
 </body>
 </html>
-
