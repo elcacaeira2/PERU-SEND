@@ -1,14 +1,15 @@
-# fly.toml app configuration file generated for peru-send-0ggfeq on 2026-12-16T04:26:10Z
+# fly.toml app configuration file generated for peru-send on 2026-06-11T01:58:40Z
 #
-# See https://docs.fly.io/reference/configuration for information about how to use this file.
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
 
-app = 'peru-send-0ggfeq'
-primary_region = 'iad'
+app = 'peru-send'
+primary_region = 'dfw'
 
 [build]
+
 [http_service]
-  internal_port = 8080
+  internal_port = 80
   force_https = true
   auto_stop_machines = 'stop'
   auto_start_machines = true
